@@ -14,7 +14,7 @@ Medium enterprises need to track stock and sales, but enterprise inventory syste
 
 Small and medium businesses end up managing stock on spreadsheets, and only find out they've run out **after** a customer asks.
 
-Our Solution
+## Our Solution
 
 A lightweight, web-based inventory system that gives medium enterprises exactly what they need — nothing more:
 
