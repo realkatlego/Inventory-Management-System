@@ -4,7 +4,8 @@
 
 Built at the **Telkom 10x Hackathon**.
 
-[![Demo Video](https://drive.google.com/file/d/1wAiOQSZghw3yLdUPWM-tDtJe1vAUUnFM/view?usp=drivesdk)
+[![Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-Video-blue)]([https://drive.google.com/file/d/1Uts4B5ypPs0HuQpqjhSUVtfO9E3d__1N/view?usp=drivesdk](https://drive.google.com/file/d/1wAiOQSZghw3yLdUPWM-tDtJe1vAUUnFM/view?usp=drivesdk))
+
 
 ## The Problem
 
