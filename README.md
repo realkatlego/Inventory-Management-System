@@ -4,6 +4,8 @@
 
 Built at the **Telkom 10x Hackathon**.
 
+[![Demo Video](https://drive.google.com/file/d/1wAiOQSZghw3yLdUPWM-tDtJe1vAUUnFM/view?usp=drivesdk)
+
 ## The Problem
 
 Medium enterprises need to track stock and sales, but enterprise inventory systems are:
