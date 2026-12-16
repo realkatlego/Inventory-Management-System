@@ -22,3 +22,16 @@ A lightweight, web-based inventory system that gives medium enterprises exactly 
 - **Live sales monitoring** — see what's selling as it happens
 - **Automatic low-stock alerts** — managers get told when to reorder, before they run out
 - **Manager dashboard** — stock and sales at a glance, in one view
+
+## Who It's For
+
+**Medium enterprises** — businesses big enough to need real inventory tracking, but not big enough to justify an enterprise ERP system.
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | **React** |
+| Charts | **Recharts** |
+| Backend | **Node.js + Express** |
+| Database | **SQLite** |
